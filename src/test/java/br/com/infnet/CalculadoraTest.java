@@ -22,4 +22,16 @@ public class CalculadoraTest {
         Calculadora calculadora = new Calculadora();
         assertEquals(6, calculadora.multiplicacao(3, 2));
     }
+
+    @Test
+    public void testDivisao() {
+        Calculadora calculadora = new Calculadora();
+        assertEquals(1, calculadora.divisao(3, 2));
+    }
+
+    @Test
+    public void testDivisaoErro() {
+        Calculadora calculadora = new Calculadora();
+        assertThrows(ArithmeticException.class, () -> calculadora.divisao(3, 0));
+    }
 }
